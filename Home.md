@@ -18,7 +18,7 @@ I had to fetch SconS for this:
 brew install scons
 ```
 
-More importantly I had to however build `RoboMongo Shell`
+More importantly I had to somehow build `RoboMongo Shell`
 
 - [https://github.com/Studio3T/robomongo/blob/master/docs/BuildingMongoDB.md?ts=4](https://github.com/Studio3T/robomongo/blob/master/docs/BuildingMongoDB.md?ts=4)
 
